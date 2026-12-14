@@ -1,6 +1,11 @@
 {
   "name": "MCP C# Starter",
-  "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:2-11.0",
+  "features": {
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "aspNetCoreRuntimeVersions": "10.0"
+    }
+  },
   "postCreateCommand": "dotnet restore",
   "customizations": {
     "vscode": {
